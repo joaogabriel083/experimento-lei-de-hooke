@@ -1,0 +1,47 @@
+{
+  "configuracoes": {
+    "aceleracao_gravidade_m_s2": 9.81,
+    "incerteza_instrumental_regua_m": 0.005,
+    "descricao": "Experimento de Física Experimental - Lei de Hooke e Associação de Molas"
+  },
+  "mola_individual": [
+    {
+      "massa_g": 10.0,
+      "medicoes_y_m": [0.035, 0.033, 0.035],
+      "y_adotado_m": 0.035
+    },
+    {
+      "massa_g": 20.0,
+      "medicoes_y_m": [0.066, 0.066, 0.066],
+      "y_adotado_m": 0.066
+    },
+    {
+      "massa_g": 30.0,
+      "medicoes_y_m": [0.101, 0.103, 0.096],
+      "y_adotado_m": 0.100
+    },
+    {
+      "massa_g": 40.0,
+      "medicoes_y_m": [0.131, 0.126, 0.128],
+      "y_adotado_m": 0.1283
+    },
+    {
+      "massa_g": 50.0,
+      "medicoes_y_m": [0.159, 0.160, 0.158],
+      "y_adotado_m": 0.159
+    }
+  ],
+  "associacao_molas": {
+    "massa_teste_g": 30.0,
+    "serie": {
+      "elongacao_medida_m": 0.192667,
+      "incerteza_m": 0.001013,
+      "medicoes_repetidas_m": [0.192, 0.193, 0.193]
+    },
+    "paralelo": {
+      "elongacao_medida_m": 0.05532,
+      "incerteza_m": 0.00750,
+      "medicoes_repetidas_m": [0.055, 0.055, 0.056]
+    }
+  }
+}
